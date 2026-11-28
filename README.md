@@ -1,2 +1,19 @@
-# BOB-Sandbox
-Free B.O.B. community for collaborative learning, open-source exploration, idea development, and peer support.
+# B.O.B. Sandbox
+
+The B.O.B. Sandbox is a free learning community from **Building on a Budget**, under **Self-Defi**. Explore open-source projects, develop ideas together, get help from peers, and share what you build.
+
+Start in [GitHub Discussions](https://github.com/Self-Defi/BOB-Sandbox/discussions). You can read public discussions without signing in. To post or reply, use your GitHub account.
+
+| Category | Use it for |
+| --- | --- |
+| Announcements | Updates from the maintainers |
+| Introductions | What you want to learn or build |
+| Ideas & Opportunities | Problems worth solving, project ideas, and workflows to explore |
+| Questions & Answers | Questions, what you tried, and accepted answers |
+| Project Showcase | Public demos, what you built, and what you learned |
+
+Read the [community and privacy guidelines](COMMUNITY_GUIDELINES.md) before posting. Use sample data in demos and keep credentials and private information out of the public repository.
+
+General education and community participation are free. Individual business implementation and personalized consultation are paid services.
+
+[Visit the B.O.B. storefront](https://bob.self-defi.com/)
