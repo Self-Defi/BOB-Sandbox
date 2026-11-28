@@ -16,4 +16,4 @@ Read the [community and privacy guidelines](COMMUNITY_GUIDELINES.md) before post
 
 General education and community participation are free. Individual business implementation and personalized consultation are paid services.
 
-[Visit the B.O.B. storefront](https://bob.self-defi.com/)
+[Visit Building on a Budget](https://bob.self-defi.com/)
