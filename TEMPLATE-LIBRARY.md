@@ -5,7 +5,12 @@
 **B.O.B. — Building on a Budget | Powered by Self-Defi**
 
 Seven software starters for Agentic Income workshops, experiments, and commercial implementation planning.
-The repositories are private. Signed-in users with access can open and copy them. Public release requires Self-Defi approval.
+
+## Access the private templates
+
+The catalog is public. The seven template repositories require a GitHub account with repository access. GitHub can show a **404** if you open a template while signed out or under a different account.
+
+[Sign in to GitHub and return to this catalog](https://github.com/login?return_to=%2FSelf-Defi%2FBOB-Sandbox%2Fblob%2Fmain%2FTEMPLATE-LIBRARY.md). If you opened this catalog inside another app on your phone, open it in Safari or your usual browser and sign in as **Self-Defi** or another account with access. Then open a template below. Public release requires Self-Defi approval.
 
 | Template | Business use | Difficulty | Agentic Income application |
 | --- | --- | --- | --- |
@@ -32,7 +37,7 @@ All seven use Git, Python 3.12+ with its standard-library SQLite module, and a b
 
 ## Start with a template
 
-1. Sign in to GitHub and open a template you have access to.
+1. Follow the sign-in link above, then open a template you have access to.
 2. Select **Use this template** → **Create a new repository**. Choose the owner, name and visibility, then clone your copy. Review its license and branding terms before reusing or distributing it. [GitHub instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 3. In your local checkout, create a virtual environment, run the tests and start the demo.
 
