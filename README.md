@@ -12,6 +12,8 @@ Start in [GitHub Discussions](https://github.com/Self-Defi/BOB-Sandbox/discussio
 | Questions & Answers | Questions, what you tried, and accepted answers |
 | Project Showcase | Public demos, what you built, and what you learned |
 
+Browse the [B.O.B. Template Library](TEMPLATE-LIBRARY.md) for workshop starters and setup instructions.
+
 Read the [community and privacy guidelines](COMMUNITY_GUIDELINES.md) before posting. Use sample data in demos and keep credentials and private information out of the public repository.
 
 General education and community participation are free. Individual business implementation and personalized consultation are paid services.
