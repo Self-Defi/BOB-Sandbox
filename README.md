@@ -9,7 +9,7 @@ Start in [GitHub Discussions](https://github.com/Self-Defi/BOB-Sandbox/discussio
 | Announcements | Updates from the maintainers |
 | Introductions | What you want to learn or build |
 | Ideas & Opportunities | Problems worth solving, project ideas, and workflows to explore |
-| BOB.ai archive | Earlier public threads. New private questions and accepted answers are in [B.O.B. Members](https://onboarding.self-defi.com/members). |
+| Q&A Archive | Earlier public threads. New private questions and accepted answers are in [B.O.B. Members](https://onboarding.self-defi.com/members). |
 | Project Showcase | Public demos, what you built, and what you learned |
 
 Browse the [B.O.B. Template Library](TEMPLATE-LIBRARY.md) for a public preview of eight private starters. Approved Build Members can request a specific template in [Members](https://onboarding.self-defi.com/members).
