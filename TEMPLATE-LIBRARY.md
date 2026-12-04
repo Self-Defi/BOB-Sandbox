@@ -6,11 +6,9 @@
 
 Eight software starters for Agentic Income workshops, experiments, and commercial implementation planning.
 
-## Access the private templates
+## Catalog preview
 
-The catalog is public. The eight template repositories require a GitHub account with repository access. GitHub can show a **404** if you open a template while signed out or under a different account.
-
-[Sign in to GitHub and return to this catalog](https://github.com/login?return_to=%2FSelf-Defi%2FBOB-Sandbox%2Fblob%2Fmain%2FTEMPLATE-LIBRARY.md). If you opened this catalog inside another app on your phone, open it in Safari or your usual browser and sign in as **Self-Defi** or another account with access. Then open a template below. Public release requires Self-Defi approval.
+These eight private templates are available to request individually. After Jay verifies Build Member eligibility, sign in through onboarding and [open B.O.B. Members](https://onboarding.self-defi.com/members). Choose a template and submit a request for review. Free signup, GitHub sign-in and one-off services do not grant access.
 
 | Template | Business use | Difficulty | Agentic Income application |
 | --- | --- | --- | --- |
@@ -39,7 +37,7 @@ The seven Python starters use Git, Python 3.12+ with its standard-library SQLite
 
 ## Start with a template
 
-1. Follow the sign-in link above, then open a template you have access to.
+1. After Jay approves your request and provides access, open the approved template.
 2. Select **Use this template** → **Create a new repository**. Choose the owner, name and visibility, then clone your copy. Review its license and branding terms before reusing or distributing it. [GitHub instructions](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 3. For a Python starter, create a virtual environment, run the tests and start the demo.
 
