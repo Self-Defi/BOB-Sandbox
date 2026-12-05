@@ -10,3 +10,14 @@ The B.O.B. Sandbox is public. Assume a discussion, attachment, issue, or commit 
 - Use GitHub’s reporting controls for abuse when available. Maintainers may remove content, lock discussions, or restrict repeat abuse.
 
 General education and community participation are free. Individual business implementation and personalized consultation are paid services.
+
+## Build, fail, regroup, rebuild
+
+Our [manifesto](MANIFESTO.md) establishes the freedom to experiment and the responsibility to learn.
+
+- Welcome unfinished work and honest setbacks. Do not ridicule, pile on, or attack a builder's character.
+- Critique claims, evidence, design and outcomes. Offer actionable feedback and allow corrections.
+- Distinguish good-faith mistakes from substantiated misconduct. Do not label someone a scammer based solely on failure; credible concerns may be raised and investigated without retaliation.
+- Accountability includes acknowledging errors, correcting misleading claims and addressing harm. Fraud, harassment and deliberate deception are not protected.
+- Moderators, including authorized automated moderators, should de-escalate, encourage constructive feedback and apply existing reporting and enforcement rules consistently. Escalate credible fraud, security or privacy concerns to authorized maintainers; do not make unsupported accusations or suppress legitimate criticism.
+- Regroup posts are voluntary. Do not pressure anyone to disclose sensitive information or failed projects publicly.
