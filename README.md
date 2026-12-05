@@ -2,6 +2,12 @@
 
 The B.O.B. Sandbox is a free learning community from **Building on a Budget**, under **Self-Defi**. Explore open-source projects, develop ideas together, get help from peers, and share what you build.
 
+## Build. Fail. Regroup. Rebuild.
+
+**Permission to fail. Responsibility to learn. Freedom to rebuild.**
+
+Unfinished ideas and honest mistakes are welcome. We challenge ideas without attacking people, learn from setbacks, and uphold accountability without public humiliation. Read our [Sandbox Manifesto](MANIFESTO.md) and share a setback using the Regroup format.
+
 Start in [GitHub Discussions](https://github.com/Self-Defi/BOB-Sandbox/discussions). You can read public discussions without signing in. To post or reply, use your GitHub account.
 
 | Category | Use it for |
